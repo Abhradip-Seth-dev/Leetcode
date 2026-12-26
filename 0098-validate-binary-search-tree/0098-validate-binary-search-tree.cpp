@@ -11,18 +11,24 @@
  */
 class Solution {
 public:
-    vector<int> inorder;
+    bool ans=true;
+    TreeNode* prev=nullptr;
     void fun(TreeNode* root){
         if(root == nullptr) return;
         fun(root->left);
-        inorder.push_back(root->val);
+        if(prev==nullptr) prev=root;
+        else{
+            if(root->val<=prev->val){
+            ans=false;
+            
+        } 
+        prev=root;
+        }
         fun(root->right);
+        
     }
     bool isValidBST(TreeNode* root) {
         fun(root);
-        for(int i=0;i<inorder.size()-1;i++){
-            if(inorder[i]>=inorder[i+1]) return false;
-        }
-        return true;
+        return ans;
     }
 };
