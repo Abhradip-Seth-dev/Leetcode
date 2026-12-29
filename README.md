@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1652-defuse-the-bomb](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/1652-defuse-the-bomb) |
 | [1929-concatenation-of-array](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/1929-concatenation-of-array) |
+| [3151-special-array-i](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3151-special-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
