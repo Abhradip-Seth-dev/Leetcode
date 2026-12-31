@@ -387,4 +387,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
