@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/0771-jewels-and-stones) |
 | [1189-maximum-number-of-balloons](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3842-toggle-light-bulbs](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3945-digit-frequency-score) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2652-sum-multiples](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/2652-sum-multiples) |
+| [2729-check-if-the-number-is-fascinating](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3280-convert-date-to-binary](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3280-convert-date-to-binary) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/Abhradip-Seth-dev/Leetcode/tree/master/3894-traffic-signal-color) |
